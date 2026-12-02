@@ -1,0 +1,33 @@
+{
+  "display_information": {
+    "name": "Emoji Rank",
+    "description": "Shows your 10 most-used emojis from the last week.",
+    "background_color": "#4a154b"
+  },
+  "features": {
+    "bot_user": {
+      "display_name": "Emoji Rank",
+      "always_online": false
+    },
+    "slash_commands": [
+      {
+        "command": "/emoji-rank",
+        "description": "Your top 10 emojis (default: last 7 days)",
+        "usage_hint": "[days, 1-30]",
+        "should_escape": false
+      }
+    ]
+  },
+  "oauth_config": {
+    "scopes": {
+      "bot": ["commands"],
+      "user": ["reactions:read", "search:read"]
+    }
+  },
+  "settings": {
+    "interactivity": { "is_enabled": false },
+    "org_deploy_enabled": false,
+    "socket_mode_enabled": true,
+    "token_rotation_enabled": false
+  }
+}
