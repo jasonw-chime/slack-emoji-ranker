@@ -30,7 +30,7 @@ To read your reactions and messages, the app needs **your user token** (`xoxp-`)
 1. Go to https://api.slack.com/apps and choose **Create New App → From a manifest**. Pick the workspace and paste in [`manifest.json`](manifest.json).
 2. Open **Basic Information → App-Level Tokens** and generate a token with scope `connections:write`. This is `SLACK_APP_TOKEN`.
 3. Open **Install App** and install the app to the workspace.
-   - On Chime's Enterprise Grid this step becomes **Request to Install**, and a Slack admin has to approve it. The app asks only for the read scopes `commands`, `reactions:read` and `search:read`.
+   - On Enterprise Grid, or any workspace that requires admin app approval, this step becomes **Request to Install**, and a Slack admin has to approve it. The app asks only for the read scopes `commands`, `reactions:read` and `search:read`.
 4. Copy the **Bot User OAuth Token** (`SLACK_BOT_TOKEN`) and the **User OAuth Token** (`SLACK_USER_TOKEN`) from **OAuth & Permissions**.
 5. Run it locally:
 
